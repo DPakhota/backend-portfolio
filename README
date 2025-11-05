@@ -1,15 +1,41 @@
 # Портфолио Backend-разработчика (Python/FastAPI)
 
-Привет! Я Дмитрий - junior backend-dev, делаю API. Умею: FastAPI, SQLite, CRUD. Готов к простым заказам (20-50k тенге).
+Привет!  
+Я **junior backend-разработчик** из ресторанного бизнеса (су-шеф → код).  
+Готов к **простым заказам от 20k тенге** (1-2 дня).
 
-## Проекты
-- [Ресторанное меню API](https://github.com/DPakhota/API_vkusno): CRUD с БД.
-
-## Контакты
-Kwork: https://kwork.ru/user/dpakhota
-Email: dpakhota@gmail.com
+---
 
 ## Навыки
-- Python basics
-- FastAPI (API, Swagger)
-- SQLAlchemy/SQLite
+- Python (основы)
+- FastAPI (REST API, Swagger)
+- SQLAlchemy + SQLite (CRUD)
+- Git, GitHub, PyCharm
+- JWT аутентификация
+- Deploy на Render.com
+
+---
+
+## Проекты
+
+### 1. [Ресторанное меню API](https://github.com/DPakhota/API_vkusno)
+- CRUD с БД SQLite
+- Swagger UI
+- Live: [https://api-vkusno.onrender.com](https://api-vkusno.onrender.com) *(добавим позже)*
+- Скрин:  
+  ![Swagger](https://github.com/DPakhota/API_vkusno/blob/main/swagger.png?raw=true)
+
+### 2. [TODO-list API](https://github.com/DPakhota/todo-api)
+- Управление задачами
+- Аналогичная архитектура
+
+---
+
+## Контакты
+- Kwork: [kwork.ru/user/dpakhota](https://kwork.ru/user/dpakhota)
+- Email: dpakhota@gmail.com
+- Telegram: @dpakhota
+
+---
+
+> Готов к тестовому заданию. Пишите!
